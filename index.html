@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UBT Quiz - Ballina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Urbanist:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="material-symbols-outlined">quiz</span>
+        UBT Quiz
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Hap menune">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="index.html" class="active">Ballina</a>
+        <a href="kuizet.html">Kuizet</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <div class="account" id="account">
+          <a href="login.html" class="btn btn-blue btn-small">Login</a>
+          <a href="register.html" class="btn btn-gold btn-small">Register</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Welcome to UBT Quiz</h1>
+          <p>Testo njohurite e tua ne HTML dhe Java, mblidh pike dhe shiko ne cilin vend je ne Leaderboard.</p>
+          <a href="kuizet.html" class="btn btn-gold">
+            <span class="material-symbols-outlined">play_arrow</span>
+            Take your quiz
+          </a>
+        </div>
+        <span class="hero-icon material-symbols-outlined">school</span>
+      </div>
+    </section>
+
+    <section class="slider-section">
+      <div class="container">
+        <div class="slider">
+          <article class="slide active">
+            <span class="material-symbols-outlined">code</span>
+            <h2>Kuizi HTML</h2>
+            <p>10 pyetje per strukturen e faqeve, elementet semantike dhe formularet.</p>
+          </article>
+          <article class="slide">
+            <span class="material-symbols-outlined">coffee</span>
+            <h2>Kuizi Java</h2>
+            <p>10 pyetje per bazat e Java-s: variablat, kushtet, ciklet dhe metodat.</p>
+          </article>
+          <article class="slide">
+            <span class="material-symbols-outlined">trophy</span>
+            <h2>Leaderboard</h2>
+            <p>Rezultati yt me i mire shfaqet ne listen e 10 lojtareve me te mire.</p>
+          </article>
+
+          <button class="slider-button" id="slidePrev" aria-label="Slide-i paraprak">
+            <span class="material-symbols-outlined">chevron_left</span>
+          </button>
+          <button class="slider-button" id="slideNext" aria-label="Slide-i tjeter">
+            <span class="material-symbols-outlined">chevron_right</span>
+          </button>
+        </div>
+
+        <div class="dots">
+          <button class="dot active" aria-label="Slide 1"></button>
+          <button class="dot" aria-label="Slide 2"></button>
+          <button class="dot" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps">
+      <div class="container">
+        <h2 class="page-title">Si funksionon</h2>
+        <div class="steps-list">
+          <article class="card">
+            <span class="material-symbols-outlined">person_add</span>
+            <h3>1. Regjistrohu</h3>
+            <p>Krijo llogarine tende dhe kycu me email dhe fjalekalim.</p>
+          </article>
+          <article class="card">
+            <span class="material-symbols-outlined">edit_note</span>
+            <h3>2. Zgjidh kuizin</h3>
+            <p>Zgjidh kuizin HTML ose Java dhe pergjigju 10 pyetjeve.</p>
+          </article>
+          <article class="card">
+            <span class="material-symbols-outlined">leaderboard</span>
+            <h3>3. Shiko rezultatin</h3>
+            <p>Rezultati yt me i mire del ne Leaderboard krahas te tjereve.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="logo">
+          <span class="material-symbols-outlined">quiz</span>
+          UBT Quiz
+        </a>
+        <p>Projekt per Dizajnin dhe Zhvillimin e Webit</p>
+        <div class="footer-links">
+          <a href="index.html">Ballina</a>
+          <a href="kuizet.html">Kuizet</a>
+          <a href="leaderboard.html">Leaderboard</a>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Narron Petrovci dhe Blin Haziri</p>
+    </div>
+  </footer>
+
+</body>
+</html>
