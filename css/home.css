@@ -1,0 +1,190 @@
+.hero {
+  padding: 64px 0;
+  background-color: var(--blue);
+  color: var(--white);
+}
+
+.hero-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  margin-bottom: var(--space-2);
+  font-size: 3rem;
+  color: var(--white);
+}
+
+.hero-text p {
+  margin-bottom: var(--space-3);
+  font-size: 1.2rem;
+}
+
+.hero-icon {
+  font-size: 200px;
+  color: var(--gold);
+}
+
+.slider-section {
+  padding: var(--space-4) 0;
+}
+
+.slider {
+  position: relative;
+  padding: var(--space-4) 72px;
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--gold);
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+.slide {
+  display: none;
+}
+
+.slide.active {
+  display: block;
+}
+
+.slide .material-symbols-outlined {
+  margin-bottom: var(--space-1);
+  font-size: 56px;
+  color: var(--blue);
+}
+
+.slide h2 {
+  margin-bottom: var(--space-1);
+  font-size: 1.8rem;
+}
+
+.slide p {
+  color: var(--gray);
+  font-size: 1.1rem;
+}
+
+.slider-button {
+  position: absolute;
+  top: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-1);
+  border: none;
+  border-radius: var(--radius);
+  background-color: var(--blue);
+  color: var(--white);
+}
+
+.slider-button:hover {
+  background-color: var(--dark-blue);
+}
+
+#slidePrev {
+  left: var(--space-2);
+}
+
+#slideNext {
+  right: var(--space-2);
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-1);
+  margin-top: var(--space-2);
+}
+
+.dot {
+  width: 32px;
+  height: 6px;
+  border: none;
+  border-radius: var(--radius);
+  background-color: var(--border);
+}
+
+.dot.active {
+  background-color: var(--gold);
+}
+
+.steps {
+  padding: var(--space-4) 0 64px;
+}
+
+.steps .page-title {
+  text-align: center;
+}
+
+.steps-list {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.steps-list .card {
+  flex: 1;
+}
+
+.steps-list .material-symbols-outlined {
+  margin-bottom: var(--space-1);
+  font-size: 40px;
+  color: var(--blue);
+}
+
+.steps-list h3 {
+  margin-bottom: var(--space-1);
+}
+
+.steps-list p {
+  color: var(--gray);
+}
+
+@media (max-width: 900px) {
+  .hero-text h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+
+  .hero-icon {
+    font-size: 140px;
+  }
+
+  .slide h2 {
+    font-size: 1.5rem;
+  }
+
+  .slide p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: var(--space-4) 0;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-icon {
+    font-size: 100px;
+  }
+
+  .slider {
+    padding: var(--space-3) 56px;
+  }
+
+  .steps-list {
+    flex-direction: column;
+  }
+}
