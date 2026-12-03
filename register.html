@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UBT Quiz - Register</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Urbanist:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="material-symbols-outlined">quiz</span>
+        UBT Quiz
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Hap menune">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="index.html">Ballina</a>
+        <a href="kuizet.html">Kuizet</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <div class="account" id="account">
+          <a href="login.html" class="btn btn-blue btn-small">Login</a>
+          <a href="register.html" class="btn btn-gold btn-small">Register</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="form-page">
+    <section class="card form-box">
+      <h1>Register</h1>
+
+      <form id="registerForm" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="firstName">Emri</label>
+            <input type="text" id="firstName" name="firstName" required>
+            <p class="error" id="error-firstName"></p>
+          </div>
+
+          <div class="field">
+            <label for="lastName">Mbiemri</label>
+            <input type="text" id="lastName" name="lastName" required>
+            <p class="error" id="error-lastName"></p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+          <p class="error" id="error-email"></p>
+        </div>
+
+        <div class="field">
+          <label for="password">Fjalekalimi</label>
+          <div class="password-box">
+            <input type="password" id="password" name="password" required>
+            <button type="button" class="toggle-password" data-field="password" aria-label="Shfaq ose fsheh fjalekalimin">
+              <span class="material-symbols-outlined">visibility</span>
+            </button>
+          </div>
+          <p class="error" id="error-password"></p>
+        </div>
+
+        <div class="field">
+          <label for="confirmPassword">Konfirmo fjalekalimin</label>
+          <div class="password-box">
+            <input type="password" id="confirmPassword" name="confirmPassword" required>
+            <button type="button" class="toggle-password" data-field="confirmPassword" aria-label="Shfaq ose fsheh fjalekalimin">
+              <span class="material-symbols-outlined">visibility</span>
+            </button>
+          </div>
+          <p class="error" id="error-confirmPassword"></p>
+        </div>
+
+        <div class="field">
+          <label for="major">Drejtimi</label>
+          <select id="major" name="major" required>
+            <option value="">Zgjidh drejtimin</option>
+            <option value="Shkenca Kompjuterike">Shkenca Kompjuterike</option>
+            <option value="Menaxhment">Menaxhment</option>
+            <option value="Arkitekture">Arkitekture</option>
+            <option value="Tjeter">Tjeter</option>
+          </select>
+          <p class="error" id="error-major"></p>
+        </div>
+
+        <fieldset class="field">
+          <legend>Viti i studimeve</legend>
+          <div class="radio-group">
+            <label class="radio-box">
+              <input type="radio" name="year" value="1">
+              Viti 1
+            </label>
+            <label class="radio-box">
+              <input type="radio" name="year" value="2">
+              Viti 2
+            </label>
+            <label class="radio-box">
+              <input type="radio" name="year" value="3">
+              Viti 3
+            </label>
+          </div>
+          <p class="error" id="error-year"></p>
+        </fieldset>
+
+        <div class="field">
+          <label class="checkbox-box" for="terms">
+            <input type="checkbox" id="terms" name="terms">
+            Pranoj kushtet e perdorimit
+          </label>
+          <p class="error" id="error-terms"></p>
+        </div>
+
+        <button type="submit" class="btn btn-blue">Regjistrohu</button>
+      </form>
+
+      <p class="form-link">Ke llogari? <a href="login.html">Login</a></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="logo">
+          <span class="material-symbols-outlined">quiz</span>
+          UBT Quiz
+        </a>
+        <p>Projekt per Dizajnin dhe Zhvillimin e Webit</p>
+        <div class="footer-links">
+          <a href="index.html">Ballina</a>
+          <a href="kuizet.html">Kuizet</a>
+          <a href="leaderboard.html">Leaderboard</a>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Narron Petrovci dhe Blin Haziri</p>
+    </div>
+  </footer>
+
+</body>
+</html>
