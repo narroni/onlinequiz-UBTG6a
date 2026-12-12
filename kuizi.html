@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UBT Quiz - Kuizi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Urbanist:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-protected="yes">
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="material-symbols-outlined">quiz</span>
+        UBT Quiz
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Hap menune">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="index.html">Ballina</a>
+        <a href="kuizet.html">Kuizet</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <div class="account" id="account">
+          <a href="login.html" class="btn btn-blue btn-small">Login</a>
+          <a href="register.html" class="btn btn-gold btn-small">Register</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="card quiz-box" id="quizBox">
+      <div class="quiz-header">
+        <span id="quizTitle"></span>
+        <span id="questionNumber"></span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress"></div>
+      </div>
+      <h2 class="question" id="question"></h2>
+      <div class="options" id="options"></div>
+      <p class="error" id="quizError"></p>
+      <div class="quiz-footer">
+        <span id="score"></span>
+        <button class="btn btn-blue" id="nextButton">
+          Tjetra
+          <span class="material-symbols-outlined">arrow_forward</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="card result-box hidden" id="resultBox">
+      <span class="trophy-icon material-symbols-outlined">emoji_events</span>
+      <h2 id="result"></h2>
+      <p id="resultMessage"></p>
+      <div class="result-buttons">
+        <button class="btn btn-blue" id="playAgain">Luaj perseri</button>
+        <a href="leaderboard.html" class="btn btn-gold">Leaderboard</a>
+        <a href="kuizet.html" class="btn btn-white">Kuiz tjeter</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="logo">
+          <span class="material-symbols-outlined">quiz</span>
+          UBT Quiz
+        </a>
+        <p>Projekt per Dizajnin dhe Zhvillimin e Webit</p>
+        <div class="footer-links">
+          <a href="index.html">Ballina</a>
+          <a href="kuizet.html">Kuizet</a>
+          <a href="leaderboard.html">Leaderboard</a>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Narron Petrovci dhe Blin Haziri</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/pyetjet.js"></script>
+</body>
+</html>
