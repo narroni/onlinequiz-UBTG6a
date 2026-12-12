@@ -1,0 +1,122 @@
+main {
+  padding: var(--space-4) var(--space-2);
+}
+
+.quiz-box,
+.result-box {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-2);
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: 500;
+  color: var(--blue);
+}
+
+.progress-bar {
+  height: 8px;
+  margin-bottom: var(--space-3);
+  background-color: var(--border);
+  border-radius: var(--radius);
+}
+
+.progress-fill {
+  width: 0;
+  height: 100%;
+  background-color: var(--gold);
+  border-radius: var(--radius);
+}
+
+.question {
+  margin-bottom: var(--space-3);
+  font-size: 1.5rem;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-bottom: var(--space-2);
+}
+
+.option {
+  width: 100%;
+  padding: 12px var(--space-2);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--white);
+  color: var(--text);
+  font-size: 1rem;
+  text-align: left;
+}
+
+.option:hover {
+  border-color: var(--blue);
+  background-color: var(--background);
+}
+
+.option.correct {
+  border-color: var(--correct);
+  background-color: var(--correct);
+  color: var(--white);
+}
+
+.option.wrong {
+  border-color: var(--error);
+  background-color: var(--error);
+  color: var(--white);
+}
+
+.quiz-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: var(--space-2);
+  font-weight: 600;
+}
+
+.result-box {
+  text-align: center;
+}
+
+.trophy-icon {
+  font-size: 64px;
+  color: var(--gold);
+}
+
+.result-box h2 {
+  margin-bottom: var(--space-1);
+  font-size: 2rem;
+}
+
+.result-box p {
+  margin-bottom: var(--space-3);
+  color: var(--gray);
+}
+
+.result-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+@media (max-width: 600px) {
+  .question {
+    font-size: 1.2rem;
+  }
+
+  .result-buttons {
+    flex-direction: column;
+  }
+
+  .result-buttons .btn,
+  .result-buttons button {
+    width: 100%;
+  }
+}
