@@ -138,3 +138,85 @@ if (registerForm) {
     window.location.href = "login.html?registered=1";
   });
 }
+
+function showMessage(text, type) {
+  const messageBox = document.getElementById("message");
+  if (!messageBox) {
+    return;
+  }
+  messageBox.textContent = text;
+  messageBox.className = "message message-" + type;
+}
+
+const loginForm = document.getElementById("loginForm");
+
+if (loginForm) {
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("registered") === "1") {
+    showMessage("Llogaria u krijua. Tani kycu.", "success");
+  } else if (params.get("redirect") === "1") {
+    showMessage("Kycu qe te fillosh kuizin.", "info");
+  }
+
+  loginForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+    clearErrors();
+
+    const email = document.getElementById("email").value.trim().toLowerCase();
+    const password = document.getElementById("password").value;
+    const rememberMe = document.getElementById("rememberMe").checked;
+
+    let valid = true;
+
+    if (email === "") {
+      showError("email", "Shkruaj email-in.");
+      valid = false;
+    } else if (!isValidEmail(email)) {
+      showError("email", "Shkruaj nje email te vlefshem.");
+      valid = false;
+    }
+
+    if (password === "") {
+      showError("password", "Shkruaj fjalekalimin.");
+      valid = false;
+    }
+
+    if (!valid) {
+      return;
+    }
+
+    const users = getUsers();
+    let foundUser = null;
+
+    for (let i = 0; i < users.length; i++) {
+      if (users[i].email === email) {
+        foundUser = users[i];
+      }
+    }
+
+    if (foundUser === null) {
+      showError("email", "Ky email nuk eshte i regjistruar. Krijo llogari te Register.");
+      return;
+    }
+
+    if (foundUser.password !== password) {
+      showError("password", "Fjalekalimi eshte gabim.");
+      return;
+    }
+
+    const activeUser = {
+      name: foundUser.firstName + " " + foundUser.lastName,
+      email: foundUser.email
+    };
+
+    if (rememberMe) {
+      localStorage.setItem("activeUser", JSON.stringify(activeUser));
+      sessionStorage.removeItem("activeUser");
+    } else {
+      sessionStorage.setItem("activeUser", JSON.stringify(activeUser));
+      localStorage.removeItem("activeUser");
+    }
+
+    window.location.href = "kuizet.html";
+  });
+}
