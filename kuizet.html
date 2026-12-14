@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UBT Quiz - Kuizet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Urbanist:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/kuizet.css">
+</head>
+<body data-protected="yes">
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="material-symbols-outlined">quiz</span>
+        UBT Quiz
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Hap menune">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="index.html">Ballina</a>
+        <a href="kuizet.html" class="active">Kuizet</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <div class="account" id="account">
+          <a href="login.html" class="btn btn-blue btn-small">Login</a>
+          <a href="register.html" class="btn btn-gold btn-small">Register</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Zgjidh kuizin</h1>
+    <p class="subtitle">Pershendetje <span id="nameOnPage"></span>! Cdo pergjigje e sakte vlen 1 pike.</p>
+
+    <section class="quizzes-list">
+      <article class="card quiz-card">
+        <span class="material-symbols-outlined">code</span>
+        <h2>Kuizi HTML</h2>
+        <p>Testo njohurite per tag-et bazike, elementet semantike, listat, linqet dhe formularet.</p>
+        <p class="info">10 pyetje · Fillestar</p>
+        <a href="kuizi.html?quiz=html" class="btn btn-blue">Fillo</a>
+      </article>
+
+      <article class="card quiz-card">
+        <span class="material-symbols-outlined">coffee</span>
+        <h2>Kuizi Java</h2>
+        <p>Testo njohurite per bazat e Java-s: tipet e te dhenave, variablat, operatoret dhe kushtet.</p>
+        <p class="info">10 pyetje · Fillestar</p>
+        <a href="kuizi.html?quiz=java" class="btn btn-blue">Fillo</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="logo">
+          <span class="material-symbols-outlined">quiz</span>
+          UBT Quiz
+        </a>
+        <p>Projekt per Dizajnin dhe Zhvillimin e Webit</p>
+        <div class="footer-links">
+          <a href="index.html">Ballina</a>
+          <a href="kuizet.html">Kuizet</a>
+          <a href="leaderboard.html">Leaderboard</a>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Narron Petrovci dhe Blin Haziri</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

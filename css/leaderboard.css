@@ -1,0 +1,129 @@
+main.container {
+  width: 100%;
+  padding-top: var(--space-4);
+  padding-bottom: var(--space-4);
+}
+
+.leaderboard-content {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+.ranking {
+  flex: 2;
+  width: 100%;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-bottom: var(--space-2);
+}
+
+.filter.active {
+  background-color: var(--blue);
+  color: var(--white);
+}
+
+.ranking-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.ranking-list li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2);
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.ranking-list li.me {
+  background-color: #FEF7E6;
+  border-color: var(--gold);
+}
+
+.ranking-list li.empty {
+  justify-content: center;
+  padding: var(--space-3);
+  color: var(--gray);
+  text-align: center;
+}
+
+.rank {
+  min-width: 28px;
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+.rank.top {
+  color: var(--gold);
+}
+
+.player-name {
+  flex: 1;
+  font-weight: 600;
+  color: var(--dark-blue);
+}
+
+.quiz-name {
+  padding: 4px var(--space-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--background);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--blue);
+}
+
+.row-score {
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: 700;
+  color: var(--dark-blue);
+}
+
+.stats {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.stats p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--gray);
+}
+
+.stat-number {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 1.2rem;
+  color: var(--blue);
+}
+
+.stats .btn {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .leaderboard-content {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .ranking-list li {
+    flex-wrap: wrap;
+    gap: var(--space-1);
+  }
+}

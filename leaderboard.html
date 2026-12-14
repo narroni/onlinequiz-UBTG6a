@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UBT Quiz - Leaderboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Urbanist:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/leaderboard.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="material-symbols-outlined">quiz</span>
+        UBT Quiz
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Hap menune">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="index.html">Ballina</a>
+        <a href="kuizet.html">Kuizet</a>
+        <a href="leaderboard.html" class="active">Leaderboard</a>
+        <div class="account" id="account">
+          <a href="login.html" class="btn btn-blue btn-small">Login</a>
+          <a href="register.html" class="btn btn-gold btn-small">Register</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Leaderboard</h1>
+    <p class="subtitle">Renditja e 10 lojtareve me rezultatet me te larta.</p>
+
+    <div class="leaderboard-content">
+      <section class="ranking">
+        <div class="filters">
+          <button type="button" class="btn btn-white btn-small filter active" data-filter="all">Te gjitha</button>
+          <button type="button" class="btn btn-white btn-small filter" data-filter="html">HTML</button>
+          <button type="button" class="btn btn-white btn-small filter" data-filter="java">Java</button>
+        </div>
+
+        <ol class="ranking-list" id="rankingList"></ol>
+      </section>
+
+      <aside class="card stats">
+        <h2>Statistikat</h2>
+        <p>Lojtare gjithsej: <strong class="stat-number" id="totalPlayers">0</strong></p>
+        <p>Rezultati me i larte: <strong class="stat-number" id="highestScore">0</strong></p>
+        <a href="kuizet.html" class="btn btn-gold">Luaj nje kuiz</a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="logo">
+          <span class="material-symbols-outlined">quiz</span>
+          UBT Quiz
+        </a>
+        <p>Projekt per Dizajnin dhe Zhvillimin e Webit</p>
+        <div class="footer-links">
+          <a href="index.html">Ballina</a>
+          <a href="kuizet.html">Kuizet</a>
+          <a href="leaderboard.html">Leaderboard</a>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Narron Petrovci dhe Blin Haziri</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
